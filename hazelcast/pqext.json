@@ -1,0 +1,9 @@
+{
+  "name": "Hazelcast",
+  "extension": "hazelcast.pq",
+  "publisher": "Fabrizio Cannizzo>",
+  "version": "0.1.0",
+  "description": "Power BI connector for Hazelcast SQL REST API",
+  "projectUrl": "https://hazelcast.com",
+  "license": "MIT"
+}
